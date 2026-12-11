@@ -24,8 +24,8 @@ The game has two gameplay levels with distinct environments. This semester-proje
 
 ## 📸 Gallery
 
-### The Main Menu (original reference screenshot)
-<img width="1900" height="944" alt="Screenshot 2025-04-20 170520" src="https://github.com/user-attachments/assets/c47ae4aa-f465-4984-bf3e-089ba2b541ae" />
+### The Main Menu
+<img width="1900" height="944" alt="Screenshot 2025-04-20 170520" src="https://i.postimg.cc/FR7dFJvS/Screenshot-2026-12-11-122901.jpg" />
 *Features a live 3D background with animated characters.*
 
 ### Dungeon Combat
